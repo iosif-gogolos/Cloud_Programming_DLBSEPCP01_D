@@ -1,0 +1,13 @@
+{
+  "name": "gdc-sync-lambda",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node20 --outfile=dist/index.js",
+    "zip": "cd dist && zip -r ../lambda.zip ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "esbuild": "^0.21.5"
+  }
+}

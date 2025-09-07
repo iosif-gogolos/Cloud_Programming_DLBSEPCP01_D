@@ -1,0 +1,1 @@
+export const handler = async (event:any)=>{ const path=event.rawPath||"/"; if(path==="/health"){ return {statusCode:200, body:JSON.stringify({ok:true})}; } return {statusCode:404, body:"Not Found"} };
